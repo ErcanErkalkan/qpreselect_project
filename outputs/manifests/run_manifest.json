@@ -1,0 +1,25 @@
+{
+  "config_path": "config/config.yaml",
+  "notes": [
+    "Model-based reproduction (no hardware).",
+    "Copy outputs/figures/*.pdf and outputs/tables/*.tex into your LaTeX folder."
+  ],
+  "outputs": {
+    "figures": [
+      "C:\\Users\\Ercan\\Drive'\u0131m\\qpreselect_project\\outputs\\figures\\pipeline.pdf",
+      "C:\\Users\\Ercan\\Drive'\u0131m\\qpreselect_project\\outputs\\figures\\psucc_curve.pdf",
+      "C:\\Users\\Ercan\\Drive'\u0131m\\qpreselect_project\\outputs\\figures\\speedup_curve.pdf"
+    ],
+    "tables": [
+      "C:\\Users\\Ercan\\Drive'\u0131m\\qpreselect_project\\outputs\\tables\\factoring_results.csv",
+      "C:\\Users\\Ercan\\Drive'\u0131m\\qpreselect_project\\outputs\\tables\\factoring_results.tex",
+      "C:\\Users\\Ercan\\Drive'\u0131m\\qpreselect_project\\outputs\\tables\\maxcut_results.csv",
+      "C:\\Users\\Ercan\\Drive'\u0131m\\qpreselect_project\\outputs\\tables\\maxcut_results.tex"
+    ]
+  },
+  "project": {
+    "name": "qpreselect",
+    "seed": 1337,
+    "version": "1.0"
+  }
+}
