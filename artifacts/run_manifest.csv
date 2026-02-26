@@ -1,0 +1,10 @@
+artifact,path,rows,rho,M,N_state,C_star,value
+factoring_results,tables/factoring_results.tex,9.0,,,,,
+maxcut_results,tables/maxcut_results.tex,4.0,0.001953125,2.0,1024.0,93.0,
+epsilon_calibration_table,tables/epsilon_calibration.tex,,,,,,
+epsilon_calibration_curve,figs/epsilon_calibration_curve.pdf,,,,,,
+compiled_budget_factoring,tables/compiled_budget_factoring.tex,,,,,,
+compiled_budget_maxcut,tables/compiled_budget_maxcut.tex,,,,,,
+qaoa_maxcut_main,tables/qaoa_maxcut_main.tex,,,,,,
+pipeline_overview,figs/fig_pipeline_overview.pdf,,,,,,
+elapsed_seconds,,,,,,,2.363
